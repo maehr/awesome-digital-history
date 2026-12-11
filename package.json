@@ -24,12 +24,12 @@
 		"hooks:run": "prek run --all-files"
 	},
 	"devDependencies": {
-		"@commitlint/cli": "^21.2.4",
+		"@commitlint/cli": "^21.3.0",
 		"@commitlint/config-conventional": "^21.2.4",
-		"@j178/prek": "^0.5.10",
+		"@j178/prek": "^0.6.1",
 		"awesome-lint": "^2.3.0",
 		"gray-matter": "^4.0.3",
-		"playwright": "^1.65.0",
-		"prettier": "^3.10.1"
+		"playwright": "^1.65.2",
+		"prettier": "^3.10.2"
 	}
 }
