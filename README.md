@@ -144,6 +144,7 @@ Finding aids for textual and multimedia [primary sources](https://en.wikipedia.o
 ### North America
 
 - [Ad\*Access](https://repository.duke.edu/dc/adaccess) - U.S. and Canadian advertisements covering five product categories - Beauty and Hygiene, Radio, Television, Transportation, and World War II propaganda - dated between 1911 and 1955.
+- [Brownstone Atlas](https://brownstoneatlas.com/) - Searchable 20.7-gigapixel historical atlas stitching 4,084 1901-1919 Sanborn Fire Insurance maps across all five New York City boroughs.
 - [Chronicling America](https://chroniclingamerica.loc.gov/) - America's historic newspapers from 1777-1963.
 - [Computer Gaming World Museum](https://www.cgwmuseum.org/) - Archive of various magazines on gaming.
 - [David Rumsey Map Collection](https://www.davidrumsey.com/) - Historical maps collection.
